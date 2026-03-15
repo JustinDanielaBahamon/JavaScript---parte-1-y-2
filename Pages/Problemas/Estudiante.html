@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Registro de Estudiantes</title>
+</head>
+<body>
+
+<h2>Registro de Estudiantes</h2>
+
+<label>Nombre:</label>
+<input type="text" id="nombre"><br><br>
+
+<label>Programa:</label>
+<input type="text" id="programa"><br><br>
+
+<label>Nota final:</label>
+<input type="number" id="nota"><br><br>
+
+<button onclick="registrarEstudiante()">Registrar</button>
+
+<hr>
+
+<label>Buscar estudiante:</label>
+<input type="text" id="buscar"><br><br>
+
+<button onclick="consultarEstudiante()">Consultar</button>
+
+<h3 id="resultado"></h3>
+
+<ul id="lista"></ul>
+
+<script src="estudiantes.js"></script>
+
+</body>
+</html>

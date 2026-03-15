@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de compras</title>
+</head>
+
+<body>
+    <h1>Productos</h1>
+    <div class="productos">
+
+        <div class="informacion-producto">
+            <p class="product-name">Balón de voleibol</p>
+            <p class="product-price">150000</p>
+            <button class="btn-add-to-cart"
+                data-nombre="Balón de voleibol"
+                data-price="150000">
+                Añadir al carrito
+            </button>
+        </div>
+
+        <div class="informacion-producto">
+            <p class="product-name">Balón de fútbol</p>
+            <p class="product-price">100000</p>
+
+            <button class="btn-add-to-cart"
+                data-nombre="Balón de fútbol"
+                data-price="100000">
+                Añadir al carrito
+            </button>
+        </div>
+
+        <div class="informacion-producto">
+            <p class="product-name">Guantes de boxeo</p>
+            <p class="product-price">100000</p>
+
+
+            <button class="btn-add-to-cart"
+                data-nombre="Guantes de boxeo"
+                data-price="100000">
+                Añadir al carrito
+            </button>
+        </div>
+
+    </div>
+
+    <!-- SECCIÓN CARRITO -->
+    <div class="carrito">
+
+        <h1>Carrito de compras</h1>
+
+        <table id="cartTable">
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Cantidad</th>
+                    <th>Precio</th>
+                    <th>Total</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <!-- Aquí JavaScript insertará los productos -->
+            </tbody>
+        </table>
+        <p id="totalGeneral">Total: $0</p>
+        <button id="clearCart">Vaciar carrito</button>
+
+    </div>
+
+    <script src="pagar.js"></script>
+
+</body>
+</html>

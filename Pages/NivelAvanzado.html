@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nivel 3- JavaScript Avanzado</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <nav>
+
+       <h2>Ejercicios JavaScript</h2>
+
+        <div class="nav-links">
+            <a href="../index.html">Inicio</a>
+            <a href="Nivelbasico.html">JS Básico</a>
+            <a href="NivelIntermedio.html">JS Intermedio</a>
+            <a href="NivelAvanzado.html">JS Avanzado</a>
+            <a href="poo.html">Problemas POO</a>    
+        </div>
+
+    </nav>
+    <header class="titulo-nivel">
+
+        <h1>Nivel 3 – JavaScript Avanzado</h1>
+
+        <p>
+            En esta sección se presentan ejercicios más avanzados de JavaScript donde se utilizan
+            condicionales, manipulación del DOM, eventos dinámicos y temporizadores para crear
+            funcionalidades más completas e interactivas.
+        </p>
+
+    </header>
+
+    <section class="contenedor-ejercicios">
+
+        <!-- EJERCICIO 7 -->
+
+        <div class="card">
+
+            <h3>7. Calculadora básica</h3>
+
+            <p>
+                <b>Objetivo:</b> Realizar operaciones matemáticas usando condicionales.
+            </p>
+
+            <p>
+                El usuario ingresa dos números y selecciona una operación.
+            </p>
+
+            <input type="number" id="num1" placeholder="Número 1">
+            <input type="number" id="num2" placeholder="Número 2">
+
+            <select id="operacion">
+
+                <option value="suma">Suma</option>
+                <option value="resta">Resta</option>
+                <option value="multiplicacion">Multiplicación</option>
+                <option value="division">División</option>
+
+            </select>
+
+            <button class="btn-normal" onclick="calcular()">Calcular</button>
+
+            <p id="mensaje"></p>
+
+            <h4>Código utilizado</h4>
+
+            <pre>
+                function calcular(){
+
+                let n1 = Number(document.getElementById("num1").value);
+                let n2 = Number(document.getElementById("num2").value);
+
+                let operacion = document.getElementById("operacion").value;
+
+                let resultado;
+
+                if(operacion === "suma"){
+                resultado = n1 + n2;
+                }
+
+                else if(operacion === "resta"){
+                resultado = n1 - n2;
+                }
+
+                else if(operacion === "multiplicacion"){
+                resultado = n1 * n2;
+                }
+
+                else if(operacion === "division"){
+                resultado = n1 / n2;
+                }
+
+                document.getElementById("mensaje").textContent = "Resultado: " + resultado;
+
+                }
+            </pre>
+
+        </div>
+
+
+
+      <!-- EJERCICIO 8 -->
+
+        <div class="card">
+
+            <h3>8. Lista de tareas</h3>
+
+            <p>
+                <b>Objetivo:</b> Crear elementos dinámicamente en el DOM.
+            </p>
+
+            <p>
+                El usuario escribe una tarea y JavaScript la agrega a la lista.
+            </p>
+
+            <input type="text" id="tareaInput" placeholder="Escribir tarea">
+
+            <button class="btn-normal" onclick="agregarTarea()">Agregar</button>
+
+            <ul id="listaTareas"></ul>
+
+            <h4>Código utilizado</h4>
+
+            <pre>
+                function agregarTarea(){
+
+                let tarea = document.getElementById("tareaInput").value;
+
+                let elemento = document.createElement("li");
+
+                elemento.textContent = tarea;
+
+                document.getElementById("listaTareas")
+                .appendChild(elemento);
+
+                }
+            </pre>
+
+        </div>
+
+
+
+        <!-- EJERCICIO 9 -->
+
+        <div class="card">
+
+            <h3>9. Cronómetro</h3>
+
+            <p>
+                <b>Objetivo:</b> Utilizar temporizadores con JavaScript.
+            </p>
+
+            <p>
+                El cronómetro permite iniciar, detener y reiniciar el tiempo.
+            </p>
+
+            <p id="tiempo">0</p>
+
+            <button class="btn-verde" onclick="iniciar()">Iniciar</button>
+            <button class="btn-rojo" onclick="detener()">Detener</button>
+            <button class="btn-azul" onclick="reiniciar()">Reiniciar</button>
+
+            <h4>Código utilizado</h4>
+
+            <pre>
+                let tiempo = 0;
+                let intervalo;
+
+                function iniciar(){
+
+                intervalo = setInterval(function(){
+
+                tiempo++;
+
+                document.getElementById("tiempo").textContent = tiempo;
+
+                },1000);
+
+                }
+
+                function detener(){
+
+                clearInterval(intervalo);
+
+                }
+
+                function reiniciar(){
+
+                tiempo = 0;
+
+                document.getElementById("tiempo").textContent = tiempo;
+
+                clearInterval(intervalo);
+
+                }
+            </pre>
+
+        </div>
+
+    </section>
+
+<footer>
+
+        <div class="footer-container">
+
+        <div>
+            <h3>Proyecto</h3>
+            <p>
+                Colección de ejercicios desarrollados en JavaScript para practicar
+                lógica de programación y Programación Orientada a Objetos.
+            </p>
+        </div>
+
+        <div>
+            <h3>Secciones</h3>
+            <p>JavaScript Básico</p>
+            <p>JavaScript Intermedio</p>
+            <p>JavaScript Avanzado</p>
+            <p>Problemas POO</p>
+        </div>
+
+        <div>
+            <h3>Información</h3>
+            <p>Autor: JDaniela</p>
+            <p>Materia: Programación</p>
+            <p>Tema: Ejercicios JavaScript</p>
+        </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Proyecto de Ejercicios JavaScript</p>
+        </div>
+
+    </footer>
+
+
+    <script src="../js/Nivel3/Ejercicio7.js"></script>
+    <script src="../js/Nivel3/Ejercicio8.js"></script>
+    <script src="../js/Nivel3/Ejercicio9.js"></script>
+
+
+
+
+
+
+</body>
+</html>

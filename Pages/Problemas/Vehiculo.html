@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Control de Vehículos</title>
+</head>
+<body>
+
+    <h2>Registro de Vehículos</h2>
+
+    <label>Marca de vehiculo</label>
+    <input type="text" id="marca"><br><br>
+
+    <label>Velocidad inicial:</label>
+    <input type="number" id="velocidad"><br><br>
+
+    <button onclick="registrarVehiculo()">Registrar Vehículo</button>
+
+    <label>Buscar vehículo:</label>
+    <input type="text" id="buscarVehiculo"><br><br>
+
+    <label>Cambio de velocidad:</label>
+    <input type="number" id="cambio"><br><br>
+
+    <button onclick="acelerar()">Aumentar velocidad</button>
+    <button onclick="frenar()">Disminuir velocidad</button>
+    <button onclick="mostrarEstado()">Mostrar estado</button>
+
+    <h3 id="resultado"></h3>
+
+    <script src="vehiculo.js"></script>
+
+</body>
+</html>

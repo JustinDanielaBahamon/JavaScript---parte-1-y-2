@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nivel 1 - JavaScript Básico</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+    <nav>
+        <h2>Ejercicios JavaScript</h2>
+
+        <div class="nav-links">
+            <a href="../index.html">Inicio</a>
+            <a href="Nivelbasico.html">JS Básico</a>
+            <a href="NivelIntermedio.html">JS Intermedio</a>
+            <a href="NivelAvanzado.html">JS Avanzado</a>
+            <a href="poo.html">Problemas POO</a>
+        </div>
+    </nav>
+
+    <header class="titulo-nivel">
+
+        <h1>Nivel 1 – JavaScript Básico</h1>
+
+        <p>
+            En esta sección se presentan ejercicios básicos para aprender a interactuar
+            con la página web utilizando JavaScript y manipular el DOM.
+        </p>
+    </header>
+
+
+    <section class="contenedor-ejercicios">
+
+        <!-- EJERCICIO 1 -->
+
+        <div class="card">
+
+            <h3>1. Mostrar texto en pantalla</h3>
+
+            <p>
+            <b>Objetivo:</b> Manipular el DOM.
+            </p>
+
+            <p>
+                Al hacer clic en el botón se mostrará un mensaje en la página.
+            </p>
+
+            <button  class="btn-normal" id="btnMensaje" onclick="mostrarMensaje()">Mostrar mensaje</button>
+
+            <p id="resultado"></p>
+
+            <h4>Código utilizado</h4>
+
+            <pre>
+                function mostrarMensaje() {
+                const mensaje = "Hola mundo desde JavaScript";
+                document.getElementById("resultado").textContent = mensaje;
+                }
+            </pre>
+
+        </div>
+
+
+
+        <!-- EJERCICIO 2 -->
+
+        <div class="card">
+
+            <h3>2. Sumar dos números</h3>
+
+            <p>
+            <b>Objetivo:</b> Capturar datos desde inputs y realizar operaciones.
+            </p>
+
+            <p>
+                El usuario ingresa dos números y JavaScript calcula la suma.
+            </p>
+
+            <input type="number" id="num1" placeholder="Número 1">
+            <input type="number" id="num2" placeholder="Número 2">
+
+            <button class="btn-normal" onclick="calcularSuma()">Calcular suma</button>
+
+            <p id="resultadoSuma"></p>
+
+            <h4>Código utilizado</h4>
+
+            <pre>
+                function calcularSuma(){
+                let n1 = document.getElementById("num1").value;
+                let n2 = document.getElementById("num2").value;
+
+                let suma = Number(n1) + Number(n2);
+
+                document.getElementById("resultadoSuma").textContent = suma;
+                }
+            </pre>
+
+        </div>
+
+
+
+        <!-- EJERCICIO 3 -->
+
+        <div class="card">
+
+            <h3>3. Cambiar color de fondo</h3>
+
+            <p>
+                <b>Objetivo:</b> Manipular estilos con JavaScript.
+            </p>
+
+            <p>
+                Los botones cambian el color de fondo de la página.
+            </p>
+
+            <button class="btn-verde" onclick="cambiarFondo1()">Verde</button>
+            <button class="btn-azul" onclick="cFondo2()">Azul</button>
+            <button class="btn-rojo" onclick="Fondo3()">Rojo</button>
+
+            <h4>Código utilizado</h4>
+
+            <pre>
+                function colorRojo(){
+                document.body.style.background = "red";
+                }
+
+                function colorAzul(){
+                document.body.style.background = "blue";
+                }
+
+                function colorVerde(){
+                document.body.style.background = "green";
+                }
+            </pre>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <div class="footer-container">
+
+        <div>
+            <h3>Proyecto</h3>
+            <p>
+                Colección de ejercicios desarrollados en JavaScript para practicar
+                lógica de programación y Programación Orientada a Objetos.
+            </p>
+        </div>
+
+        <div>
+            <h3>Secciones</h3>
+            <p>JavaScript Básico</p>
+            <p>JavaScript Intermedio</p>
+            <p>JavaScript Avanzado</p>
+            <p>Problemas POO</p>
+        </div>
+
+        <div>
+            <h3>Información</h3>
+            <p>Autor: JDaniela</p>
+            <p>Materia: Programación</p>
+            <p>Tema: Ejercicios JavaScript</p>
+        </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Proyecto de Ejercicios JavaScript</p>
+        </div>
+
+    </footer>
+
+
+    <script src="../js/Nivel1/Ejercicio1.js"></script>
+    <script src="../js/NIvel1/Ejercicio2.js"></script>
+    <script src="../js/Nivel1/Ejercicio3.js"></script>
+
+</body>
+</html>

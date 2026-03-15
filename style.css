@@ -1,0 +1,423 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f5f5f5;
+color:#333;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#F7DF1E;
+padding:15px 40px;
+box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+nav h2{
+color:#000;
+font-weight:bold;
+}
+
+.nav-links a{
+margin-left:20px;
+text-decoration:none;
+color:#000;
+font-weight:bold;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#444;
+}
+
+/* MENU RESPONSIVE */
+
+.menu-icon{
+display:none;
+font-size:24px;
+cursor:pointer;
+}
+
+/* TITULO PRINCIPAL */
+
+h1{
+text-align:center;
+margin-top:40px;
+font-size:38px;
+}
+
+body p{
+text-align:center;
+max-width:700px;
+margin:20px auto;
+line-height:1.6;
+}
+
+/* SECCIONES */
+
+section{
+max-width:1100px;
+margin:40px auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+padding:20px;
+}
+
+/* TARJETAS */
+
+section div{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+section div:hover{
+transform:translateY(-5px);
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+section h3{
+margin-bottom:10px;
+color:#000;
+}
+
+section a{
+display:inline-block;
+margin-top:15px;
+padding:10px 15px;
+background:#F7DF1E;
+color:#000;
+text-decoration:none;
+font-weight:bold;
+border-radius:5px;
+transition:0.3s;
+}
+
+section a:hover{
+background:#e6cc14;
+}
+
+/* FOOTER */
+
+footer{
+margin-top:60px;
+background:#111;
+color:white;
+padding:40px 20px;
+}
+
+.footer-container{
+max-width:1100px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.footer-container h3{
+margin-bottom:10px;
+color:#F7DF1E;
+}
+
+.footer-container p{
+text-align:left;
+margin:0;
+}
+
+.footer-bottom{
+text-align:center;
+margin-top:25px;
+border-top:1px solid #333;
+padding-top:15px;
+font-size:14px;
+}
+
+/*nivel basico contenedor */
+
+.titulo-nivel{
+text-align:center;
+margin-top:40px;
+max-width:800px;
+margin-left:auto;
+margin-right:auto;
+}
+
+
+
+/* CONTENEDOR DE EJERCICIOS */
+
+.contenedor-ejercicios{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:60px;
+
+max-width:1200px;
+margin:auto;
+}
+
+
+
+/* TARJETAS */
+
+.card{
+background:white;
+width:320px;
+min-height:450px;
+padding:30px;
+border-radius:12px;
+box-shadow:0 6px 18px rgb(255, 230, 0);
+
+display:flex;
+flex-direction:column;
+justify-content:flex-start;
+gap:10px;
+
+transition:0.3s;
+}
+
+
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 10px 24px rgba(0,0,0,0.15);
+}
+
+
+
+.card h3{
+margin-bottom:5px;
+font-size:20px;
+}
+
+
+
+.card p{
+line-height:1.5;
+}
+
+
+
+/* INPUTS */
+
+.card input{
+width:100%;
+padding:10px;
+margin-top:6px;
+border-radius:6px;
+border:1px solid #ecd7d7;
+font-size:14px;
+}
+
+
+
+/* BOTONES */
+
+.card button{
+margin-top:10px;
+padding:10px 18px;
+border:none;
+font-weight:bold;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+
+.card button:hover{
+background:#e6cc14;
+transform:scale(1.05);
+}
+
+
+
+/* BLOQUE DE CODIGO */
+
+pre{
+background:#000000;
+color:#e3e6ff;
+padding:15px;
+border-radius:6px;
+margin-top:15px;
+font-size:13px;
+overflow:auto;
+}
+
+/* botones de ejercicio 3 nivel 1*/
+
+button{
+padding:10px 18px;
+border:none;
+border-radius:6px;
+font-weight:bold;
+cursor:pointer;
+color:rgb(255, 239, 239);
+transition:0.3s;
+}
+
+
+
+/* BOTON VERDE */
+
+.btn-verde{
+background-color:#2ecc71;
+}
+
+.btn-verde:hover{
+background-color:#27ae60;
+}
+
+
+
+/* BOTON AZUL */
+
+.btn-azul{
+background-color:#3498db;
+}
+
+.btn-azul:hover{
+background-color:#2980b9;
+}
+
+
+
+/* BOTON ROJO */
+
+.btn-rojo{
+background-color:#e74c3c;
+}
+
+.btn-rojo:hover{
+background-color:#c0392b;
+}
+
+
+.btn-normal{
+margin-top:10px;
+padding:10px 18px;
+border:none;
+background:#F7DF1E;
+color:rgb(255, 255, 255);
+font-weight:bold;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn-normal:hover{
+background:#e6cc14;
+transform:scale(1.05);
+}
+
+/*boton eliminar*/
+
+
+
+
+/* LISTA DE TAREAS */
+
+#listaTareas{
+margin-top:15px;
+padding-left:20px;
+}
+
+/* cada tarea */
+
+#listaTareas li{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:10px;
+}
+
+/* BOTON ELIMINAR */
+
+.btn-eliminar{
+background:#e74c3c;
+color:white;
+border:none;
+padding:6px 12px;
+border-radius:5px;
+cursor:pointer;
+font-size:13px;
+transition:0.3s;
+}
+
+.btn-eliminar:hover{
+background:#c0392b;
+}
+
+/* CONTENEDOR SOLO PARA POO */
+
+.contenedor-poo{
+
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:40px;
+
+max-width:1200px;
+margin:auto;
+
+padding:60px;
+
+}
+
+
+/* TARJETAS SOLO PARA POO */
+
+.card-poo{
+
+background:white;
+
+width:260px;
+
+min-height:200px;
+
+padding:20px;
+
+border-radius:10px;
+
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+
+transition:0.3s;
+
+}
+
+.card-poo:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+
+}
+
+.card-poo h3{
+
+font-size:18px;
+
+margin-bottom:10px;
+
+}
+
+.card-poo p{
+
+font-size:14px;
+
+line-height:1.4;
+
+}
