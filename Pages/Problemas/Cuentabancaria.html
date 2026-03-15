@@ -2,53 +2,78 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<title>Banco</title>
+<title>Sistema Bancario</title>
+<link rel="stylesheet" href="../../style.css">
 
-<link rel="stylesheet" href="../style.css">
 </head>
 <body>
-
-
 
     <nav>
 
         <h2>Ejercicios JavaScript</h2>
 
         <div class="nav-links">
-            <a href="../index.html">Inicio</a>
-            <a href="Nivelbasico.html">JS Básico</a>
-            <a href="NivelIntermedio.html">JS Intermedio</a>
-            <a href="NivelAvanzado.html">JS Avanzado</a>
-            <a href="poo.html">Problemas POO</a>
+            <a href="../../index.html">Inicio</a>
+            <a href="../Nivelbasico.html">JS Básico</a>
+            <a href="../NivelIntermedio.html">JS Intermedio</a>
+            <a href="../NivelAvanzado.html">JS Avanzado</a>
+            <a href="../poo.html">Problemas POO</a>
         </div>
 
     </nav>
 
-    <h2>Sistema de Cuenta Bancaria</h2>
 
-    <label>Nombre del cliente:</label>
-    <input type="text" id="cliente"><br><br>
+    <header class="titulo-nivel">
 
-    <label>Número de cuenta:</label>
-    <input type="text" id="cuenta"><br><br>
+        <h1>Sistema de Cuenta Bancaria</h1>
 
-    <label>Saldo inicial:</label>
-    <input type="number" id="saldo"><br><br>
+        <p>
+            Simulación de operaciones bancarias utilizando
+            Programación Orientada a Objetos.
+        </p>
 
-    <button onclick="crearCuenta()">Crear Cuenta</button>
-
-    <hr>
-
-    <label>Monto:</label>
-    <input type="number" id="monto"><br><br>
-
-    <button onclick="depositar()">Depositar</button>
-    <button onclick="retirar()">Retirar</button>
-    <button onclick="consultar()">Consultar saldo</button>
-
-    <h3 id="resultado"></h3>
+    </header>
 
 
+    <section class="contenedor-poo-sistema">
+
+        <div class="card-sistema">
+
+        <h3>Crear Cuenta</h3>
+
+        <label>Nombre del cliente</label>
+        <input type="text" id="cliente">
+
+        <label>Número de cuenta</label>
+        <input type="text" id="cuenta">
+
+        <label>Saldo inicial</label>
+        <input type="number" id="saldo">
+
+        <button class="btn-verde" onclick="crearCuenta()">
+        Crear Cuenta
+        </button>
+
+        <hr>
+
+        <h3>Operaciones</h3>
+
+        <label>Monto</label>
+        <input type="number" id="monto">
+
+        <div class="botones-banco">
+
+            <button class="btn-verde" onclick="depositar()">Depositar</button>
+            <button class="btn-rojo" onclick="retirar()">Retirar</button>
+            <button class="btn-azul" onclick="consultar()">Consultar saldo</button>
+
+        </div>
+
+        <h3 id="resultado"></h3>
+
+        </div>
+
+    </section>
 
 
 
@@ -82,20 +107,12 @@
         </div>
 
         <div class="footer-bottom">
-            <p>© 2026 Proyecto de Ejercicios JavaScript</p>
+        <p>© 2026 Proyecto de Ejercicios JavaScript</p>
         </div>
 
     </footer>
 
-
-    <script src="../js/Nivel2/Ejercicio4.js"></script>
-    <script src="../js/Nivel2/Ejercicio5.js"></script>
-    <script src="../js/Nivel2/Ejercicio6.js"></script>
-
-
-    <script src="cuenta.js"></script>
-
-
+    <script src="../../js/POO/cuenta.js"></script>
 
 </body>
 </html>

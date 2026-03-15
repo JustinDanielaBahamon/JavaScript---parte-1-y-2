@@ -3,33 +3,126 @@
 <head>
 <meta charset="UTF-8">
 <title>Inventario de Tienda</title>
+
+<link rel="stylesheet" href="../../style.css">
+
 </head>
 <body>
 
-<h2>Inventario de Productos</h2>
 
-    <label>Nombre del producto:</label>
-    <input type="text" id="nombre"><br><br>
+    <nav>
 
-    <label>Precio:</label>
-    <input type="number" id="precio"><br><br>
+        <h2>Ejercicios JavaScript</h2>
 
-    <label>Cantidad:</label>
-    <input type="number" id="cantidad"><br><br>
+        <div class="nav-links">
+            <a href="../../index.html">Inicio</a>
+            <a href="../Nivelbasico.html">JS Básico</a>
+            <a href="../NivelIntermedio.html">JS Intermedio</a>
+            <a href="../NivelAvanzado.html">JS Avanzado</a>
+            <a href="../poo.html">Problemas POO</a>
+        </div>
 
-    <button onclick="registrarProducto()">Registrar Producto</button>
+    </nav>
 
-    <hr>
 
-    <label>Buscar producto:</label>
-    <input type="text" id="buscar"><br><br>
 
-    <button onclick="consultarProducto()">Consultar Producto</button>
-    <button onclick="valorInventario()">Valor Total Inventario</button>
+    <header class="titulo-nivel">
 
-    <h3 id="resultado"></h3>
+        <h1>Sistema de Inventario de Tienda</h1>
 
-    <script src="inventario.js"></script>
+        <p>
+            Este sistema permite registrar productos, consultar información
+            y calcular el valor total del inventario disponible.
+        </p>
+
+    </header>
+
+
+
+    <section class="contenedor-poo-sistema">
+
+        <div class="card-sistema">
+
+        <h3>Registrar Producto</h3>
+
+        <label>Nombre del producto</label>
+        <input type="text" id="nombre">
+
+        <label>Precio</label>
+        <input type="number" id="precio">
+
+        <label>Cantidad</label>
+        <input type="number" id="cantidad">
+
+        <button class="btn-verde" onclick="registrarProducto()">
+        Registrar Producto
+        </button>
+
+        <hr>
+
+
+        <h3>Consultar Inventario</h3>
+
+        <label>Buscar producto</label>
+        <input type="text" id="buscar">
+
+        <div class="botones-banco">
+
+            <button class="btn-azul" onclick="consultarProducto()">
+            Consultar Producto
+            </button>
+
+            <button class="btn-rojo" onclick="valorInventario()">
+            Valor Total Inventario
+            </button>
+
+        </div>
+
+        <h3 id="resultado"></h3>
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+    <div class="footer-container">
+
+    <div>
+    <h3>Proyecto</h3>
+        <p>
+        Colección de ejercicios desarrollados en JavaScript para practicar
+        lógica de programación y Programación Orientada a Objetos.
+        </p>
+    </div>
+
+    <div>
+        <h3>Secciones</h3>
+        <p>JavaScript Básico</p>
+        <p>JavaScript Intermedio</p>
+        <p>JavaScript Avanzado</p>
+        <p>Problemas POO</p>
+    </div>
+
+    <div>
+        <h3>Información</h3>
+        <p>Autor: JDaniela</p>
+        <p>Materia: Programación</p>
+        <p>Tema: Ejercicios JavaScript</p>
+    </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Proyecto de Ejercicios JavaScript</p>
+    </div>
+
+    </footer>
+
+
+
+    <script src="../../js/POO/inventario.js"></script>
 
 </body>
 </html>

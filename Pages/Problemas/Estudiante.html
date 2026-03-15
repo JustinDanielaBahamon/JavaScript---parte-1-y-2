@@ -3,34 +3,121 @@
 <head>
 <meta charset="UTF-8">
 <title>Registro de Estudiantes</title>
+
+<link rel="stylesheet" href="../../style.css">
+
 </head>
 <body>
 
-<h2>Registro de Estudiantes</h2>
 
-<label>Nombre:</label>
-<input type="text" id="nombre"><br><br>
+    <nav>
 
-<label>Programa:</label>
-<input type="text" id="programa"><br><br>
+        <h2>Ejercicios JavaScript</h2>
 
-<label>Nota final:</label>
-<input type="number" id="nota"><br><br>
+        <div class="nav-links">
+            <a href="../../index.html">Inicio</a>
+            <a href="../Nivelbasico.html">JS Básico</a>
+            <a href="../NivelIntermedio.html">JS Intermedio</a>
+            <a href="../NivelAvanzado.html">JS Avanzado</a>
+            <a href="../poo.html">Problemas POO</a>
+        </div>
 
-<button onclick="registrarEstudiante()">Registrar</button>
+    </nav>
 
-<hr>
 
-<label>Buscar estudiante:</label>
-<input type="text" id="buscar"><br><br>
 
-<button onclick="consultarEstudiante()">Consultar</button>
+    <header class="titulo-nivel">
+        <h1>Sistema de Registro de Estudiantes</h1>
 
-<h3 id="resultado"></h3>
+        <p>
+            Este sistema permite registrar estudiantes, consultar su información
+            y verificar si aprobaron o no una asignatura según su nota final.
+        </p>
+    </header>
 
-<ul id="lista"></ul>
 
-<script src="estudiantes.js"></script>
+
+    <section class="contenedor-poo-sistema">
+
+        <div class="card-sistema">
+
+            <h3>Registrar Estudiante</h3>
+
+            <label>Nombre</label>
+            <input type="text" id="nombre">
+
+            <label>Programa</label>
+            <input type="text" id="programa">
+
+            <label>Nota final</label>
+            <input type="number" id="nota">
+
+            <button class="btn-verde" onclick="registrarEstudiante()">
+            Registrar Estudiante
+            </button>
+
+            <hr>
+
+
+            <h3>Consultar Estudiante</h3>
+
+            <label>Buscar estudiante</label>
+            <input type="text" id="buscar">
+
+            <button class="btn-azul" onclick="consultarEstudiante()">
+            Consultar
+            </button>
+
+            <h3 id="resultado"></h3>
+
+            <h3>Lista de estudiantes</h3>
+
+            <ul id="lista"></ul>
+
+        </div>
+
+    </section>
+
+
+
+    <footer>
+
+        <div class="footer-container">
+
+        <div>
+            <h3>Proyecto</h3>
+            <p>
+            Colección de ejercicios desarrollados en JavaScript para practicar
+            lógica de programación y Programación Orientada a Objetos.
+            </p>
+        </div>
+
+        <div>
+            <h3>Secciones</h3>
+            <p>JavaScript Básico</p>
+            <p>JavaScript Intermedio</p>
+            <p>JavaScript Avanzado</p>
+            <p>Problemas POO</p>
+        </div>
+
+        <div>
+            <h3>Información</h3>
+            <p>Autor: JDaniela</p>
+            <p>Materia: Programación</p>
+            <p>Tema: Ejercicios JavaScript</p>
+        </div>
+
+        </div>
+
+        <div class="footer-bottom">
+        <p>© 2026 Proyecto de Ejercicios JavaScript</p>
+        </div>
+
+    </footer>
+
+
+
+    <script src="../../js/POO/estudiante.js"></script>
 
 </body>
 </html>
