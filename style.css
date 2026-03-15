@@ -629,3 +629,40 @@ margin:auto;
 margin-bottom:10px;
 
 }
+
+
+.remove-item{
+
+background:#e74c3c;
+color:white;
+border:none;
+padding:6px 12px;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+
+}
+
+.remove-item:hover{
+
+background:#c0392b;
+
+}
+
+
+/*Biblioteca*/
+
+.btn-naranja{
+
+background:#8e44ad;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:6px;
+cursor:pointer;
+
+}
+
+.btn-naranja:hover{
+background:#6c3483;
+}

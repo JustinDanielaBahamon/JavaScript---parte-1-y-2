@@ -3,32 +3,130 @@
 <head>
 <meta charset="UTF-8">
 <title>Biblioteca</title>
+
+<link rel="stylesheet" href="../../style.css">
+
 </head>
+
 <body>
 
-    <h2>Sistema de Biblioteca</h2>
+    <!-- NAVBAR -->
+    <nav>
 
-    <label>Título:</label>
-    <input type="text" id="titulo"><br><br>
+        <h2>Ejercicios JavaScript</h2>
 
-    <label>Autor:</label>
-    <input type="text" id="autor"><br><br>
+        <div class="nav-links">
+            <a href="../../index.html">Inicio</a>
+            <a href="../Nivelbasico.html">JS Básico</a>
+            <a href="../NivelIntermedio.html">JS Intermedio</a>
+            <a href="../NivelAvanzado.html">JS Avanzado</a>
+            <a href="../poo.html">Problemas POO</a>
+        </div>
 
-    <button onclick="registrarLibro()">Registrar Libro</button>
+    </nav>
 
-    <hr>
 
-    <label>Buscar libro:</label>
-    <input type="text" id="buscarLibro"><br><br>
+    <!-- TITULO -->
+    <header class="titulo-nivel">
 
-    <button onclick="consultarLibro()">Consultar</button>
-    <button onclick="prestarLibro()">Prestar</button>
-    <button onclick="devolverLibro()">Devolver</button>
-    <button onclick="mostrarLibros()">Mostrar todos los libros</button>
+        <h1>Sistema de Biblioteca</h1>
 
-    <h3 id="resultadoLibro"></h3>
+        <p>
+            Permite registrar libros, consultar su información y controlar
+            el préstamo y devolución de cada libro.
+        </p>
 
-    <script src="biblioteca.js"></script>
+    </header>
+
+
+    <!-- SISTEMA -->
+    <section class="contenedor-poo-sistema">
+
+        <div class="card-sistema">
+
+            <h3>Registrar libro</h3>
+
+            <label>Título</label>
+            <input type="text" id="titulo">
+
+            <label>Autor</label>
+            <input type="text" id="autor">
+
+            <button class="btn-verde" onclick="registrarLibro()">
+            Registrar libro
+            </button>
+
+            <hr>
+
+            <h3>Gestión de libros</h3>
+
+            <label>Buscar libro</label>
+            <input type="text" id="buscarLibro">
+
+            <div class="botones-biblioteca">
+
+            <button class="btn-azul" onclick="consultarLibro()">
+            Consultar
+            </button>
+
+            <button class="btn-naranja" onclick="prestarLibro()">
+            Prestar
+            </button>
+
+            <button class="btn-verde" onclick="devolverLibro()">
+            Devolver
+            </button>
+
+            <button class="btn-normal" onclick="mostrarLibros()">
+            Mostrar todos
+            </button>
+
+            </div>
+
+            <h3 id="resultadoLibro"></h3>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-container">
+
+        <div>
+            <h3>Proyecto</h3>
+            <p>
+            Colección de ejercicios desarrollados en JavaScript para practicar
+            lógica de programación y Programación Orientada a Objetos.
+            </p>
+        </div>
+
+        <div>
+            <h3>Secciones</h3>
+            <p>JavaScript Básico</p>
+            <p>JavaScript Intermedio</p>
+            <p>JavaScript Avanzado</p>
+            <p>Problemas POO</p>
+        </div>
+
+        <div>
+            <h3>Información</h3>
+            <p>Autor: JDaniela</p>
+            <p>Materia: Programación</p>
+            <p>Tema: Ejercicios JavaScript</p>
+        </div>
+
+        </div>
+
+        <div class="footer-bottom">
+        <p>© 2026 Proyecto de Ejercicios JavaScript</p>
+        </div>
+
+    </footer>
+
+    <script src="../../js/POO/biblioteca.js"></script>
 
 </body>
 </html>
